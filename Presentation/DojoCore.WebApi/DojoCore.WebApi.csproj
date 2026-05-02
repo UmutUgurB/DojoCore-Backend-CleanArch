@@ -1,0 +1,15 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net9.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\Core\DojoCore.Application\DojoCore.Application.csproj" />
+    <ProjectReference Include="..\..\Infrastructure\DojoCore.Infrastructure\DojoCore.Infrastructure.csproj" />
+    <ProjectReference Include="..\..\Infrastructure\DojoCore.Persistence\DojoCore.Persistence.csproj" />
+  </ItemGroup>
+
+</Project>
